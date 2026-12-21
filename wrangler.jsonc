@@ -5,8 +5,30 @@
   "compatibility_date": "2026-12-01",
   "workers_dev": true,
   "routes": [
-    {"pattern":"leazenproducts.com/portfolio*","zone_name":"leazenproducts.com"},
-    {"pattern":"www.leazenproducts.com/portfolio*","zone_name":"leazenproducts.com"}
+    {
+      "pattern": "leazenproducts.com/portfolio*",
+      "zone_name": "leazenproducts.com"
+    },
+    {
+      "pattern": "www.leazenproducts.com/portfolio*",
+      "zone_name": "leazenproducts.com"
+    },
+    {
+      "pattern": "leazenproducts.com/software",
+      "zone_name": "leazenproducts.com"
+    },
+    {
+      "pattern": "leazenproducts.com/software/",
+      "zone_name": "leazenproducts.com"
+    },
+    {
+      "pattern": "www.leazenproducts.com/software",
+      "zone_name": "leazenproducts.com"
+    },
+    {
+      "pattern": "www.leazenproducts.com/software/",
+      "zone_name": "leazenproducts.com"
+    }
   ],
   "assets": {
     "directory": "./public",
@@ -14,5 +36,11 @@
     "run_worker_first": true,
     "html_handling": "force-trailing-slash",
     "not_found_handling": "none"
-  }
+  },
+  "services": [
+    {
+      "binding": "STOREFRONT",
+      "service": "leazen-products-store"
+    }
+  ]
 }
