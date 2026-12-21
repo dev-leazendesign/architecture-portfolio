@@ -1,6 +1,6 @@
 const headers={
  'Content-Security-Policy':"default-src 'none'; img-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; base-uri 'none'; frame-ancestors 'none'; form-action 'none'",
- 'Referrer-Policy':'strict-origin-when-cross-origin','X-Content-Type-Options':'nosniff','X-LeAzen-Portfolio':'luxury-6','X-Robots-Tag':'index, follow'
+ 'Referrer-Policy':'strict-origin-when-cross-origin','X-Content-Type-Options':'nosniff','X-LeAzen-Portfolio':'luxury-7','X-Robots-Tag':'index, follow'
 };
 export default {
  async fetch(request,env){
