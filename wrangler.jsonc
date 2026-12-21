@@ -1,0 +1,18 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "leazen-architecture-portfolio",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "routes": [
+    {"pattern":"leazenproducts.com/portfolio*","zone_name":"leazenproducts.com"},
+    {"pattern":"www.leazenproducts.com/portfolio*","zone_name":"leazenproducts.com"}
+  ],
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": true,
+    "html_handling": "force-trailing-slash",
+    "not_found_handling": "none"
+  }
+}
