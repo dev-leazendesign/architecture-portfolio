@@ -13,3 +13,7 @@
 - Config wrangler.jsonc + worker.mjs + public/portfolio; deploy with `npx wrangler deploy` only in authorized no-additional-cost environment. No GitHub Actions required or supplied. The Cloudflare free-plan Git build integration may deploy it from this repository. Do not upgrade plan or enable paid usage.
 - Run `node --check public/portfolio/app.js` and `node --check worker.mjs`, verify all local images resolve, mobile layout, lightbox, model rotate/zoom/reset and bottom résumé; after deployment GET /portfolio/ and check header X-LeAzen-Portfolio: luxury-5. Verify /api/sales/survey remains 422 invalid for a safe same-origin empty JSON POST.
 - Full visual and deployed verification status must be checked against current Worker version before reporting success.
+
+## Cloudflare connection — VERIFIED
+- 2026-12-20: connected the existing free-plan leazen-architecture-portfolio Worker to dev-leazendesign/architecture-portfolio, production main, deploy command npx wrangler deploy; preview builds disabled. The dashboard confirmed the connection and requested a new commit to trigger its first build. This commit is that deployment trigger. Live validation remains pending until the deployment succeeds.
+- Source commit 9b3814a4f600e8b11a7697e811bfe9d920f4ef64 includes all 32 source, asset and handoff files. Static path checks, Node syntax checks, résumé section placement and private contact exclusion checks passed locally. No GitHub Actions workflow was added or used.
