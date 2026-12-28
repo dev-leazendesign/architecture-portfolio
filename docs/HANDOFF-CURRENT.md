@@ -30,3 +30,7 @@
 - Expanded factual résumé from PDF: 3 roles, 12 detailed responsibilities, education, coursework, capabilities and football program. Reverse-chronological experience, no invented achievements or licensure claims. Bottom card with PDF thumbnail, view and download. Responsive two-column desktop/single-column mobile.
 - New progressive enhancement `public/portfolio/portfolio-motion.js`: IntersectionObserver reveal animation for hero, project titles, individual gallery images, model cards, résumé blocks, document card and footer. Content is never pre-hidden, no continuous animation, reduced-motion preference respected, no third-party dependencies. Existing viewer and lightbox script untouched.
 - Acceptance: node syntax checks, verify public HTML contains all gallery links and PDF view/download, PDF SHA matches original, inspect live desktop and mobile-width presentation, animate as scrolling, check reduced-motion and retain survey validation. Worker header luxury-7 denotes this revision. Verify deployment before claiming live.
+
+## Contact split, 2026-12-28 (owner decision)
+- Drafting inquiries go to the owner mailbox printed on the business card; software and website development go to the development mailbox.
+- index.html (navigation, resume, footer) uses the drafting mailbox. website-showcase.js keeps the development one.
