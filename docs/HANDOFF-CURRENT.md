@@ -34,3 +34,4 @@
 ## Contact split, 2026-12-28 (owner decision)
 - Drafting inquiries go to the owner mailbox printed on the business card; software and website development go to the development mailbox.
 - index.html (navigation, resume, footer) uses the drafting mailbox. website-showcase.js keeps the development one.
+- Resume PDF, 2026-12-28 (owner request): only the email in the header changed, to the drafting mailbox. The rest is the owner's original page. New SHA-256 ce6e51a7563285b4706389e273a78dfb4afffd827d94f0859f7d3050146cbdba replaces the earlier byte-for-byte copy. Preview image regenerated.
